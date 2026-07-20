@@ -1,1 +1,1 @@
-Welcome to the MIDIAno_nc wiki!
+[Welcome to the Aibolem_MIDIAno_nc wiki!](https://github.com/aibolem/MIDIAno_nc/wiki/Home/)
