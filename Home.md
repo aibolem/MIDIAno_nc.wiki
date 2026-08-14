@@ -1,5 +1,7 @@
 [Welcome to the Aibolem_MIDIAno_nc wiki!](https://github.com/aibolem/MIDIAno_nc/wiki/Home/)
 
+lokalt:  "G:\Clones_github\MIDIAno_nc\MIDIAno_nc-master\MIDIAno_nc-master\serviceWorker.js"
+
 MIDIAno_nc_Aibolem
 
 https://aibolem.github.io/MIDIAno_nc/
